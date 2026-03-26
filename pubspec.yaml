@@ -1,0 +1,29 @@
+name: vybtune
+description: music player 30s' app
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  http: ^1.2.2
+  audioplayers: ^5.2.1
+  shared_preferences: ^2.3.2
+  speech_to_text: ^6.6.0
+  google_fonts: ^6.2.1
+  collection: ^1.18.0
+
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/Home.jpg
+    - assets/images/slide1.jpg
+    - assets/images/slide2.jpg
