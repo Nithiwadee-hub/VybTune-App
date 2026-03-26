@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "867112799980",
+    "project_id": "vybtunes",
+    "storage_bucket": "vybtunes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867112799980:android:36bfd1486fd4b5f4189fc9",
+        "android_client_info": {
+          "package_name": "com.app.vybtune"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAS9hP57tta3yTgvdHSzJMgWmOGSd3DyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867112799980:android:983bef24861dd9c2189fc9",
+        "android_client_info": {
+          "package_name": "com.example.vybtunes_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAS9hP57tta3yTgvdHSzJMgWmOGSd3DyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
